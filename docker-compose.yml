@@ -14,7 +14,7 @@ services:
       - wp_net
 
   wordpress:
-    image: wordpress:latest
+    image: wordpress:6
     container_name: wp_app
     restart: unless-stopped
     depends_on:
